@@ -363,10 +363,10 @@ SIMPLIFICATION.\@  VARIK opines that (a term of \F J \B x \B z\ exists iff \B x 
 \subsection{la'o zoi.\ \F{VA→VA2}\ .zoi.}
 
 \begin{code}
-VA→VA2 : ∀ {a b c} → {A : Set a} → {B : A → Set b}
+VA→VA2 : ∀ {a b c d} → {A : Set a} → {B : A → Set b}
        → (x : A)
        → (Iv : Interval c)
-       → (_≈_ : (x : A) → (_ _ : B x) → Set b)
+       → (_≈_ : (x : A) → (_ _ : B x) → Set d)
        → VA.Vg A B Iv _≈_ x
        → VA2.Vg (B x) (B x) id Iv (_≈_ _)
 VA→VA2 _ _ _ vg b1 b2 = record {
