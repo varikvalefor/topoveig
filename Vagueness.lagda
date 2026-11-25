@@ -356,8 +356,8 @@ SIMPLIFICATION.\@  VARIK opines that (a term of \F J \B x \B z\ exists iff \B x 
 \subsection{le ctaipe be le su'u na'e ke na'e ranji pe'a smuvrici ke'e janai cu na'e pavysmu / The Proof of that (Non-Specificity Implies Ambiguity)}
 
 \begin{code}
-  ¬Sp→Am : Am → ¬ Sp
-  ¬Sp→Am sp am = {!!}
+  ¬Sp→Am : ¬ Sp → Am
+  ¬Sp→Am = {!!}
 \end{code}
 
 \subsection{le ctaipe be le su'u na'e ranji pe'a smuvrici janai cu prane le ka ce'u na'e ranji pe'a smuvrici / The Proof of that (``Perfect'' Ambiguity Implies Ambiguity)}
