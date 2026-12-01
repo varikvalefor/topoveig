@@ -151,7 +151,6 @@ open import Data.Product
     uncurry;
     proj₁;
     _×_;
-    _,_;
     Σ;
     ∃
   )
